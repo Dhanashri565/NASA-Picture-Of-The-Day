@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>NASA Picture Of The Day</title>
+
+  <link rel="stylesheet" href="style.css" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <div class="container">
+
+    <header class="hero-section">
+      <h1>NASA Astronomy Picture Of The Day</h1>
+      <p>
+        Explore the universe one day at a time through NASA’s breathtaking
+        astronomy collection.
+      </p>
+    </header>
+
+    <section id="current-image-container"></section>
+
+    <section id="search-section">
+
+      <h2>Search For Another Day</h2>
+
+      <form id="search-form">
+
+        <div class="input-group">
+          <label for="search-input">Choose Date</label>
+
+          <input
+            type="date"
+            id="search-input"
+            required
+          />
+        </div>
+
+        <button type="submit">
+          Search
+        </button>
+
+      </form>
+
+    </section>
+
+    <section id="history-section">
+
+      <h2>Previous Searches</h2>
+
+      <ul id="search-history"></ul>
+
+    </section>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
